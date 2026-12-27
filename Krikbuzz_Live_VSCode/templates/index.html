@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krikbuzz Live</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">🏏 Krikbuzz <span>LIVE</span></div><div class="sub">Cricket dashboard · Demo match</div></header>
+<main>
+  <section class="hero"><p class="eyebrow">MATCH CENTRE</p><h1>Hyderabad Hawks <small>vs</small> Chennai Kings</h1><p id="status">Loading match...</p>
+    <div class="score"><div><span id="score">--</span><small>RUNS</small></div><div><span id="wickets">--</span><small>WICKETS</small></div><div><span id="overs">--</span><small>OVERS</small></div></div>
+    <button id="nextBall">Simulate next ball</button>
+  </section>
+  <div class="grid">
+    <section class="panel"><h2>Recent deliveries</h2><div id="recent" class="recent"></div></section>
+    <section class="panel"><h2>Match assistant</h2><p class="muted">Ask about this demo match.</p><form id="askForm"><input id="question" placeholder="How is the match going?" required><button>Ask</button></form><p id="answer"></p></section>
+    <section class="panel"><h2>Predict the winner</h2><form id="predictionForm"><input id="username" placeholder="Your name"><select id="winner"><option>Hyderabad Hawks</option><option>Chennai Kings</option></select><button>Save prediction</button></form><p id="predictionResult"></p></section>
+    <section class="panel"><h2>Fan chat</h2><form id="chatForm"><input id="chatName" placeholder="Your name"><input id="chatMessage" placeholder="Write a message..." required><button>Send</button></form><div id="chatMessages"></div></section>
+  </div>
+  <p class="foot">Demo only: simulated scores, local SQLite storage, no external live cricket feed.</p>
+</main><script src="/static/app.js"></script>
+</body></html>
